@@ -18,5 +18,5 @@ How to build React functional components, manage state using useState, handle ev
 
 ## Links
 
-- [Live Demo](https://snehashrestha123.github.io/project-name)
-- [Source Code](https://github.com/snehashrestha123/project-name)
+- [Live Demo](https://snehashrestha123.github.io/React-To-Do-App/)
+- [Source Code](https://github.com/Snehashrestha123/React-To-Do-App)
