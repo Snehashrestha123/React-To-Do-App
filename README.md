@@ -14,7 +14,7 @@ This is a React-based To-Do App that helps users manage their daily tasks effici
 
 ## What I Learned
 
-How to build React functional components, manage state using useState, handle events, dynamically render lists with .map(), and update the UI without refreshing the page.
+How to build React functional components, manage state using useState, handle events, dynamically render lists with .map().
 
 ## Links
 
